@@ -1,4 +1,4 @@
-# Oviel C. Crespo Carreño
+# Oviel Carreño Crespo
 
 Independent researcher based in Havana, Cuba, working at the intersection of biology, environmental health, and geospatial data.
 
